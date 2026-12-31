@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="44" viewBox="0 0 780 44" role="img" aria-label="Building AI-powered products; exploring LLMs and multi-agent systems; open to AI and ML internships">
+  <title>Developer focus</title>
+  <defs><clipPath id="typing"><rect x="38" y="0" width="704" height="44"><animate attributeName="width" values="0;704;704;0" keyTimes="0;.38;.86;1" dur="4s" repeatCount="indefinite"/></rect></clipPath></defs>
+  <rect width="780" height="44" rx="9" fill="#111c2e"/>
+  <g font-family="Consolas,monospace" font-size="21" font-weight="600" fill="#67e8f9" clip-path="url(#typing)">
+    <text x="38" y="28" opacity="1">Building AI-powered products<animate attributeName="opacity" values="1;0;0;1" keyTimes="0;.333333;.666667;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></text>
+    <text x="38" y="28" opacity="0">Exploring LLMs &amp; multi-agent systems<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.333333;.666667;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></text>
+    <text x="38" y="28" opacity="0">Open to AI / ML internships<animate attributeName="opacity" values="0;0;1;0" keyTimes="0;.333333;.666667;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></text>
+  </g>
+  <text x="14" y="28" font-family="Consolas,monospace" font-size="21" font-weight="600" fill="#93c5fd">&gt;</text>
+</svg>

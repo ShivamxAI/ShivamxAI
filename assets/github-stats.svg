@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="160" viewBox="0 0 960 160" role="img" aria-label="GitHub activity snapshot"><title>GitHub activity snapshot</title><rect width="960" height="160" rx="16" fill="#111c2e"/><g font-family="system-ui,Segoe UI,Arial,sans-serif">
+<text x="28" y="44" font-size="22" font-weight="700" fill="#f8fafc">GitHub activity snapshot</text>
+<text x="28" y="78" font-size="15" font-weight="400" fill="#94a3b8">Live statistics will appear after the first successful workflow run.</text>
+<text x="28" y="108" font-size="13" font-weight="400" fill="#67e8f9">Run the Refresh profile assets workflow to generate live data.</text>
+</g></svg>

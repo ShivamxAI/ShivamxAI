@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 230" width="960" height="230" role="img" aria-label="Shivam Kalangan, AI and Full-Stack Developer">
+  <title>Shivam Kalangan — AI &amp; Full-Stack Developer</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101827"/><stop offset="1" stop-color="#102c48"/></linearGradient>
+    <linearGradient id="accent"><stop stop-color="#60a5fa"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8cbef5" stroke-opacity=".08"/></pattern>
+    <clipPath id="clip"><rect width="960" height="230" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="960" height="230" fill="url(#bg)"/>
+    <rect width="960" height="230" fill="url(#grid)"/>
+    <g fill="none" stroke="#38bdf8" stroke-width="1.2" opacity=".35">
+      <path d="M640 35 730 76 810 34 910 83 825 150 730 76 690 179 825 150 930 202M810 34 825 150M910 83 930 202"/>
+      <path d="M640 35 690 179" stroke-dasharray="4 6"/>
+    </g>
+    <g fill="#67e8f9">
+      <circle cx="640" cy="35" r="4"/><circle cx="730" cy="76" r="5"/><circle cx="810" cy="34" r="4"/><circle cx="910" cy="83" r="5"/><circle cx="825" cy="150" r="6"/><circle cx="690" cy="179" r="4"/><circle cx="930" cy="202" r="4"/>
+      <circle cx="730" cy="76" r="7" opacity=".7" fill="none" stroke="#67e8f9"><animate attributeName="r" values="7;20;7" dur="3s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0;.7" dur="3s" repeatCount="indefinite"/></circle>
+      <circle cx="825" cy="150" r="8" opacity=".7" fill="none" stroke="#67e8f9"><animate attributeName="r" values="8;24;8" dur="4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0;.7" dur="4s" repeatCount="indefinite"/></circle>
+      <circle r="4" fill="#fff"><animateMotion path="M640 35 730 76 825 150 910 83 810 34 730 76 640 35" dur="8s" repeatCount="indefinite"/></circle>
+    </g>
+    <g font-family="system-ui,Segoe UI,Arial,sans-serif">
+      <text x="48" y="51" fill="#67e8f9" font-size="13" font-weight="700" letter-spacing="2">DEVELOPER PORTFOLIO</text>
+      <text x="45" y="111" fill="#f8fafc" font-weight="700" font-size="50">Shivam Kalangan</text>
+      <text x="48" y="147" fill="#93c5fd" font-size="23" font-weight="600">AI &amp; Full-Stack Developer</text>
+      <text x="48" y="183" fill="#cbd5e1" font-size="15">LLM applications  ·  AI agents  ·  Backend engineering</text>
+    </g>
+    <rect x="0" y="224" width="960" height="6" fill="url(#accent)"/>
+  </g>
+</svg>
