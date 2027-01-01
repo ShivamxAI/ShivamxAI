@@ -38,7 +38,7 @@ I'm a **Computer Science & Engineering student** based in India, building practi
 | **[🧠 NextRound](https://github.com/ShivamxAI/NextRound)** · [Live site](https://nextroundweb.xyz/) | Context-aware AI technical interviewer with tailored questions, voice responses, and actionable feedback. | React, TypeScript, FastAPI, Gemini, Firebase |
 | **[🌍 AI Travel Planner](https://github.com/ShivamxAI/Travel_Planner)** | Multi-agent itinerary generator with specialized destination, planning, budgeting, and coordination agents. | Python, LangChain, LangGraph, Gemini |
 | **[📊 Backoffice Reconciliation Hub](https://github.com/ShivamxAI/Backoffice-Reconciliation-Hub)** · [Live site](https://backoffice-reconciliation-hub-1.onrender.com/) | Automates bank-statement versus ledger matching with dashboards and reporting. | Django, Pandas, PostgreSQL, Bootstrap |
-| **[⛓️ On-Chain Expense Manager](https://github.com/ShivamxAI/ExpenseManager)** · [Live site](https://expensemanager-nine.vercel.app/) | Wallet-based expense tracking with a smart contract deployed on the Flare Coston2 testnet. | Solidity, Next.js, wagmi, viem |
+| **[💻 NextCode](https://github.com/ShivamxAI/nextcode)** · [Live site](https://shivamxai-nextcodeai.shivam-portfolio.workers.dev/) | VS Code extension that suggests code inline using local AI by default or a cloud model you choose. | VS Code, Ollama, Tree-sitter |
 
 > Explore more experiments and projects in [my repositories](https://github.com/ShivamxAI?tab=repositories).
 
@@ -51,8 +51,6 @@ I'm a **Computer Science & Engineering student** based in India, building practi
 <img src="assets/contribution-snake.svg" width="100%" alt="Animated snake traversing the GitHub contribution calendar" />
 
 </div>
-
-<sub>Automatically updated daily by GitHub Actions. Statistics cover owned public repositories; language percentages measure code bytes, not proficiency. Contribution counts reflect the GitHub API's visible calendar.</sub>
 
 ## 🤝 Let's connect
 
